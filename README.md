@@ -207,21 +207,6 @@ bash run_python_scripts.sh
 
 ---
 
-## Citation
-
-If you use this code or results in your research, please cite this repository:
-
-```
-@misc{shafizadeh2024epidural,
-  author       = {Behnoud Shafizadeh},
-  title        = {9 UNets Fine-tuned on Epidural Brain CT Cases},
-  year         = {2024},
-  howpublished = {\url{https://github.com/behnoudshafizadeh/9-Unets-finetuned-on-Epidural-Brain-Cases_Project}}
-}
-```
-
----
-
 ## License
 
 This project is open-source and available under the [MIT License](LICENSE).
